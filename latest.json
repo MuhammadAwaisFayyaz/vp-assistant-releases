@@ -1,8 +1,8 @@
 {
-  "version": "V112",
+  "version": "V113",
   "releaseDate": "2026-12-24",
   "notes": "在线全量更新",
   "size": 27444224,
-  "sha256": "2a0124a188fb9408173966560d4eb93e2244d4e68975fbadc7e497cbd6a7ce88",
-  "downloadUrl": "https://github.com/MuhammadAwaisFayyaz/vp-assistant-releases/releases/download/V112/VP%E5%A4%9A%E5%BC%80%E8%B7%9F%E9%9A%8F%E5%8A%A9%E6%89%8B-V112.exe"
+  "sha256": "e2c847f9f495cd6dd00563daa70eff7851e9e76b27ab411006d43a173786ccde",
+  "downloadUrl": "https://github.com/MuhammadAwaisFayyaz/vp-assistant-releases/releases/download/V113/VPAssistant-V113.exe"
 }
