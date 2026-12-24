@@ -1,8 +1,9 @@
 {
-  "version": "V114",
+  "version": "V115",
   "releaseDate": "2026-12-24",
-  "notes": "仅修复手柄映射界面：恢复完整底图，校准连线与按键落点，适配明暗主题和原有缩放。原按键绑定、1P/2P 切换、保存及游戏业务保持。\n",
-  "size": 27446272,
-  "sha256": "3d13de56717e45756c928c6db72d3ef7be4d983e32b2f6d3b98236b4e52ec9ff",
-  "downloadUrl": "https://github.com/MuhammadAwaisFayyaz/vp-assistant-releases/releases/download/V114/VPAssistant-V114.exe"
+  "notes": "更新提示统一为更新服务器，并接入备用更新服务器。公告顶部加入交流群：688390190，补齐历史版本标题并整理空行。保留 V114 手柄界面修复及原游戏业务。\n",
+  "size": 27447296,
+  "sha256": "9d90f14ea4dad07449f9f4a16786ee83ca58bf92fbedf54fbac0282f364cf779",
+  "downloadUrl": "https://github.com/MuhammadAwaisFayyaz/vp-assistant-releases/releases/download/V115/VPAssistant-V115.exe",
+  "backupDownloadUrl": "https://github.com/da-li-qi-ji/vp-assistant-releases/releases/download/V115/VPAssistant-V115.exe"
 }
